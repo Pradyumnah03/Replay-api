@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-[#020314] text-gray-100;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #1a1b26; }
+::-webkit-scrollbar-thumb { background: #2a2b3d; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #3d3f5c; }
+
+/* Code editor textarea */
+.code-editor {
+  @apply font-mono text-xs bg-[#16161e] text-gray-200 p-3 rounded-md
+         border border-[#2a2b3d] resize-none focus:outline-none
+         focus:border-indigo-500 transition-colors;
+}
+
+/* Status badge colours */
+.status-2xx { @apply text-emerald-400 bg-emerald-400/10; }
+.status-3xx { @apply text-yellow-400  bg-yellow-400/10; }
+.status-4xx { @apply text-orange-400  bg-orange-400/10; }
+.status-5xx { @apply text-red-400     bg-red-400/10; }
+.status-0   { @apply text-gray-400    bg-gray-400/10; }
